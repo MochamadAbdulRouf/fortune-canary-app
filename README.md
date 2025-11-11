@@ -139,4 +139,4 @@ done
 {"version":"1.0.0"}
 ```
 
-This Application copy from google cloud skill boost, I just focus deploy the Application.
+This application was copied from Google Cloud Skill Boost. I only focused on application deployment.
